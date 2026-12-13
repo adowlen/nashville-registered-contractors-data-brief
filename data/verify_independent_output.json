@@ -1,0 +1,22 @@
+{
+ "checks": {
+  "rows": true,
+  "companies": true,
+  "profession_types": true,
+  "top_profession": true,
+  "nashville_rows": true,
+  "tn_rows": true,
+  "single_profession_companies": true,
+  "max_rows_one_company": true
+ },
+ "pass": true,
+ "recomputed": {
+  "rows": 8181,
+  "companies": 2357,
+  "top_profession": [
+   "General Contractor License",
+   2175
+  ],
+  "nashville_rows": 5348
+ }
+}

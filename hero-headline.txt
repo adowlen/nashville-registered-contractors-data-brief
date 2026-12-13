@@ -1,0 +1,4 @@
+8,181 registrations, 2,357 companies
+Nashville registered professional contractors, snapshot 2026-12-13
+Mean 3.47 profession registrations per company; only 141 companies hold a single type
+Source: Registered Professional Contractors, Metro Nashville open data, pulled 2026-12-13

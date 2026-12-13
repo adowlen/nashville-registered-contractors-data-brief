@@ -1,0 +1,222 @@
+{
+ "dataset": "Registered Professional Contractors (Registered_Professional_Contractors_view_2, ArcGIS FeatureServer layer 0), Metropolitan Government of Nashville and Davidson County (NashvilleOpenData org services2.arcgis.com/HdTo6HJqh92wn4D8)",
+ "snapshot_date": "2026-12-13",
+ "rows": 8181,
+ "server_count": 8181,
+ "unit": "one row = one company-by-profession-type registration record as published; a company registered under several profession types appears once per type. Row counts are registration counts, not company counts.",
+ "basis": "Company identity is the Company_Name string trimmed and uppercased, exactly as recorded with no merging of name variants. City and state are the recorded City/ST strings trimmed and uppercased, unmerged (misspellings and variants stay separate and are reported).",
+ "companies": 2357,
+ "rows_per_company_mean_derived": 3.47,
+ "rows_per_company_median": 3.0,
+ "profession_types": 111,
+ "top_professions": [
+  {
+   "type": "General Contractor License",
+   "rows": 2175,
+   "share_pct": 26.59
+  },
+  {
+   "type": "State Residential Building",
+   "rows": 1031,
+   "share_pct": 12.6
+  },
+  {
+   "type": "State Commercial Building",
+   "rows": 359,
+   "share_pct": 4.39
+  },
+  {
+   "type": "State Building Contractor All",
+   "rows": 351,
+   "share_pct": 4.29
+  },
+  {
+   "type": "State Commercial Small Building",
+   "rows": 324,
+   "share_pct": 3.96
+  },
+  {
+   "type": "Alarm Contractor License",
+   "rows": 295,
+   "share_pct": 3.61
+  },
+  {
+   "type": "Low Voltage Installation",
+   "rows": 283,
+   "share_pct": 3.46
+  },
+  {
+   "type": "State Home Improvement",
+   "rows": 275,
+   "share_pct": 3.36
+  },
+  {
+   "type": "Equipment Installation",
+   "rows": 260,
+   "share_pct": 3.18
+  },
+  {
+   "type": "Electrical S/M Contractor Lic",
+   "rows": 249,
+   "share_pct": 3.04
+  },
+  {
+   "type": "State Electrical Contractor",
+   "rows": 219,
+   "share_pct": 2.68
+  },
+  {
+   "type": "Gas/Mechanical Up to 750 BTUS",
+   "rows": 180,
+   "share_pct": 2.2
+  }
+ ],
+ "top2_professions_rows": 3206,
+ "top2_professions_share_pct": 39.19,
+ "top10_professions_share_pct": 68.48,
+ "profession_types_under_10_rows": 58,
+ "profession_types_under_10_rows_total_rows": 235,
+ "single_profession_companies": 141,
+ "single_profession_companies_share_pct": 5.98,
+ "companies_5plus_professions": 506,
+ "companies_10plus_professions": 80,
+ "max_professions_one_company": 22,
+ "max_rows_one_company": 22,
+ "top_companies_by_rows": [
+  {
+   "company": "JARRETT BUILDERS INC",
+   "rows": 22
+  },
+  {
+   "company": "ICF BUILDERS",
+   "rows": 18
+  },
+  {
+   "company": "CONTRACT PROPERTIES INC",
+   "rows": 18
+  },
+  {
+   "company": "COMFORT GROUP INC, THE",
+   "rows": 17
+  },
+  {
+   "company": "BOUCHARD, JOHN & SONS CO",
+   "rows": 17
+  },
+  {
+   "company": "WHEELER INC",
+   "rows": 17
+  },
+  {
+   "company": "BROWNELL ENTERPRISES INC",
+   "rows": 16
+  },
+  {
+   "company": "COOLRAY OF TENNESSEE LLC",
+   "rows": 16
+  },
+  {
+   "company": "ADVANCED BUILDING SOLUTIONS INC",
+   "rows": 16
+  },
+  {
+   "company": "WARNER CONSTRUCTION INC",
+   "rows": 15
+  }
+ ],
+ "top10_companies_rows": 172,
+ "top10_companies_share_pct": 2.1,
+ "geography": {
+  "nashville_city_rows": 5348,
+  "nashville_city_share_pct": 65.37,
+  "other_city_rows": 2833,
+  "tn_rows": 8179,
+  "non_tn_rows": 2,
+  "non_tn_st_values": {
+   "TM": 2
+  },
+  "distinct_city_strings": 39,
+  "top_cities": [
+   {
+    "city": "NASHVILLE",
+    "rows": 5348,
+    "share_pct": 65.37
+   },
+   {
+    "city": "BRENTWOOD",
+    "rows": 439,
+    "share_pct": 5.37
+   },
+   {
+    "city": "GOODLETTSVILLE",
+    "rows": 382,
+    "share_pct": 4.67
+   },
+   {
+    "city": "ANTIOCH",
+    "rows": 335,
+    "share_pct": 4.09
+   },
+   {
+    "city": "MADISON",
+    "rows": 326,
+    "share_pct": 3.98
+   },
+   {
+    "city": "HERMITAGE",
+    "rows": 241,
+    "share_pct": 2.95
+   },
+   {
+    "city": "OLD HICKORY",
+    "rows": 205,
+    "share_pct": 2.51
+   },
+   {
+    "city": "MT JULIET",
+    "rows": 130,
+    "share_pct": 1.59
+   },
+   {
+    "city": "NOLENSVILLE",
+    "rows": 127,
+    "share_pct": 1.55
+   },
+   {
+    "city": "JOELTON",
+    "rows": 101,
+    "share_pct": 1.23
+   },
+   {
+    "city": "LAVERGNE",
+    "rows": 94,
+    "share_pct": 1.15
+   },
+   {
+    "city": "WHITES CREEK",
+    "rows": 94,
+    "share_pct": 1.15
+   }
+  ],
+  "city_string_variants": {
+   "NASHVILE": 8,
+   "WHTIES CREEK": 5,
+   "WHITES CREEK": 94,
+   "GOODLETTESVILLE": 4,
+   "GOODLETTSVILLE": 382,
+   "MT JULIET": 130,
+   "MT. JULIET": 54,
+   "MOUNT JULIET": 20,
+   "LAVERGNE": 94,
+   "LA VERGNE": 33
+  }
+ },
+ "zip_blank_rows": 111,
+ "duplicate_rows_excluding_objectid": 1,
+ "human_scale_derived": {
+  "registrations_per_company": 3.47,
+  "nashville_address_one_in": 1.53,
+  "general_contractor_one_in": 3.76
+ },
+ "internal_control": "profession-type counts, city-string counts, and per-company row counts each sum to the full row count exactly"
+}

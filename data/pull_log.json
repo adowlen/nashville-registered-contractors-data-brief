@@ -1,0 +1,23 @@
+{
+ "service": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Registered_Professional_Contractors_view_2/FeatureServer/0",
+ "layer_name": "RegisteredProfessionalContractors",
+ "fields": [
+  "Company_Name",
+  "Prof__Type",
+  "Address",
+  "City",
+  "ST",
+  "ZIP",
+  "Lon",
+  "Lat",
+  "ObjectId"
+ ],
+ "editingInfo": {
+  "lastEditDate": 1797155548159,
+  "schemaLastEditDate": 1797155548159,
+  "dataLastEditDate": 1797155548159
+ },
+ "server_count": 8181,
+ "pulled_rows": 8181,
+ "pulled_at_unix": 1797168562
+}
